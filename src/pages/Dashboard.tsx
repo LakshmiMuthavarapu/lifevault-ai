@@ -15,7 +15,7 @@ import {
   Lightbulb,
   Clock
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { aiEngine } from '../lib/aiEngine';
 import type { FamilyReadinessReport } from '../lib/aiEngine';
 import { formatCurrency, convertCurrency, formatShortValue } from '../lib/currency';

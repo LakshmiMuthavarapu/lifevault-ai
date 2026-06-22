@@ -13,7 +13,7 @@ import {
   RefreshCw,
   LayoutDashboard
 } from 'lucide-react';
-import { useApp } from '../../context/AppContext';
+import { useApp } from '../../context/useApp';
 
 interface NavbarProps {
   currentPage: string;

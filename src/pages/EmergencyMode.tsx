@@ -18,7 +18,7 @@ import {
   Heart,
   ShieldCheck
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 
 interface EmergencyModeProps {
   setPage: (page: string) => void;

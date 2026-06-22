@@ -9,7 +9,7 @@ import {
   FolderLock,
   X
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { Asset } from '../lib/mockData';
 import { CURRENCIES, formatCurrency } from '../lib/currency';
 

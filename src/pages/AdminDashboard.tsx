@@ -9,7 +9,7 @@ import {
   Shield,
   Clock
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { api } from '../lib/api';
 import { aiEngine } from '../lib/aiEngine';
 import { Asset, Document } from '../lib/mockData';

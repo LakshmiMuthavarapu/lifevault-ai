@@ -9,7 +9,7 @@ import {
   UserPlus,
   AlertCircle
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 
 export const EmergencyContacts: React.FC = () => {
   const { 

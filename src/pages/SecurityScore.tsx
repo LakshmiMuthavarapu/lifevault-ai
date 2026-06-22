@@ -11,7 +11,7 @@ import {
   FileText,
   FolderLock
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 
 interface SecurityScoreProps {
   setPage: (page: string) => void;

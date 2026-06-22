@@ -13,7 +13,7 @@ import {
   RefreshCw,
   Loader2
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { formatCurrency } from '../lib/currency';
 
 interface DocumentAnalysisProps {

@@ -8,7 +8,7 @@ import {
   Loader2,
   HelpCircle
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { aiEngine } from '../lib/aiEngine';
 import { api } from '../lib/api';
 

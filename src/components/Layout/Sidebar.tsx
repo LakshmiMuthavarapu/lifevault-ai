@@ -7,7 +7,7 @@ import {
   Users,
   ShieldAlert
 } from 'lucide-react';
-import { useApp } from '../../context/AppContext';
+import { useApp } from '../../context/useApp';
 
 interface SidebarProps {
   currentPage: string;

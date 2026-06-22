@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { FolderLock, ShieldCheck, Mail, Lock, User, Sparkles, Shield } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { supabase } from '../lib/supabaseClient';
 
 interface AuthProps {

@@ -9,7 +9,7 @@ import {
   Activity,
   User
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { aiEngine } from '../lib/aiEngine';
 import { formatCurrency, convertCurrency } from '../lib/currency';
 

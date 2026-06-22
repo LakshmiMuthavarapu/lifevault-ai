@@ -17,7 +17,7 @@ import {
   Check,
   ShieldAlert
 } from 'lucide-react';
-import { useApp } from '../context/AppContext';
+import { useApp } from '../context/useApp';
 import { formatCurrency } from '../lib/currency';
 import { api } from '../lib/api';
 import { isMissingExtractedValue, normalizeExtractedData } from '../lib/documentExtraction';
